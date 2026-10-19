@@ -29,7 +29,7 @@ curl -fsSL https://raw.githubusercontent.com/verhoturkin/teacher-box/main/script
 он перечислит порты, которые нужно открыть в файрволе облачного провайдера. Параметры для установки
 без вопросов (`--domain`, `--no-calls`, `--port`, `--yes` …) — `install.sh --help`.
 
-Дальше портал обслуживает команда `teacherbox`: `status`, `logs`, `update`, `backups`, `config` —
+Дальше портал обслуживает команда `teacherbox`: `status`, `logs`, `update`, `backups`, `config`, `reset` —
 подробнее в
 [эксплуатации](https://github.com/verhoturkin/teacher-box/blob/main/docs/operations.md#команда-teacherbox).
 
